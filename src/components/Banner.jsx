@@ -1,23 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaCheck } from 'react-icons/fa';
 import profile from '../images/profile.webp';
 
-const checks = [
-  'Matches the design on every screen',
-  'Responsive on phone, tablet and desktop',
-  'Keyboard and contrast checked',
-  'Loading and error states handled',
-  'Tested against the acceptance criteria',
-  'Images and bundle size optimised',
-]
+// Things I am doing right now. Keep this list short and true.
+const now = [
+  { what: 'Teaching IT and running IT support', where: 'Gokkusagi International School, Istanbul' },
+  { what: 'Building EduSync Pro', where: 'School management system, live as a demo' },
+  { what: 'Learning Angular and RxJS', where: 'For my next frontend role' },
+];
 
 const Banner = ({ title }) => {
   if (title) {
     return (
-      <section className="pt-28 pb-10 px-4 3xl:px-6 border-b border-line">
-        <div className="fade-up max-w-6xl mx-auto">
-          <p className="text-muted font-semibold">Zaryab Khan</p>
+      <section className="pt-24 pb-8 px-4 3xl:px-6 border-b border-line">
+        <div className="max-w-6xl mx-auto">
+          <p className="text-muted">Zaryab Khan</p>
           <h1 className="mt-1 text-3xl 3xl:text-4xl font-extrabold tracking-tight text-text">{title}</h1>
         </div>
       </section>
@@ -25,76 +22,60 @@ const Banner = ({ title }) => {
   }
 
   return (
-    <section id="home" className="relative overflow-hidden pt-28 pb-16 3xl:pt-36 3xl:pb-24 px-4 3xl:px-6 border-b border-line">
-      <div
-        aria-hidden="true"
-        className="hero-glow pointer-events-none absolute -top-40 -left-32 w-[36rem] h-[36rem] rounded-full opacity-25 blur-3xl"
-        style={{ background: 'radial-gradient(circle, #6C9EF8 0%, transparent 65%)' }}
-      />
-      <div className="relative max-w-6xl mx-auto grid gap-12 5xl:grid-cols-[1.25fr_1fr] items-center">
+    <section id="home" className="pt-24 pb-14 3xl:pt-32 3xl:pb-20 px-4 3xl:px-6 border-b border-line">
+      <div className="fade-up max-w-6xl mx-auto grid gap-10 5xl:grid-cols-[1fr_17rem] items-start">
         <div>
-          <div className="fade-up flex items-center gap-4" style={{ animationDelay: '0.05s' }}>
-            <img
-              src={profile}
-              alt="Muhammad Zaryab Khan"
-              width="64"
-              height="64"
-              className="w-16 h-16 rounded-full object-cover border border-line"
-            />
-            <div>
-              <p className="font-bold text-text">Muhammad Zaryab Khan</p>
-              <p className="text-sm text-muted">Istanbul, Turkey</p>
-            </div>
-          </div>
-
-          <h1 style={{ animationDelay: '0.15s' }} className="fade-up mt-8 text-4xl 3xl:text-5xl 6xl:text-6xl font-extrabold tracking-tight leading-[1.05] text-text max-w-[20ch]">
-            Frontend developer who builds the whole app
+          <p className="text-muted">Istanbul, Turkey</p>
+          <h1 className="mt-3 text-4xl 3xl:text-5xl 6xl:text-[3.6rem] font-extrabold tracking-tight leading-[1.05] text-text max-w-[18ch]">
+            Hi, I'm Zaryab. I build web apps with React and Node.js.
           </h1>
-          <p style={{ animationDelay: '0.3s' }} className="fade-up mt-6 text-lg text-muted max-w-[52ch] leading-relaxed">
-            I turn designs into fast, responsive React interfaces and connect them to Node.js APIs,
-            with a tester's eye for detail.
+          <p className="mt-6 text-lg text-muted max-w-[54ch] leading-relaxed">
+            I take a design and turn it into a fast, responsive interface, then wire it up to a real
+            back end. Years of testing hospital software taught me to check the small things before
+            anyone else has to.
           </p>
 
-          <div style={{ animationDelay: '0.45s' }} className="fade-up mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="/Muhammad_Zaryab_Khan_CV.pdf"
               download
-              className="inline-flex items-center px-5 py-3 rounded-lg bg-accent text-ink font-bold hover:bg-[#86B0FA] hover:-translate-y-0.5 transition"
+              className="inline-flex items-center px-5 py-3 rounded bg-accent text-ink font-semibold hover:bg-[#17318A] transition-colors"
             >
               Download CV
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center px-5 py-3 rounded-lg border border-line text-text font-bold hover:border-accent hover:-translate-y-0.5 transition"
+              className="inline-flex items-center px-5 py-3 rounded border border-text/25 text-text font-semibold hover:border-accent hover:text-accent transition-colors"
             >
               Get in touch
             </Link>
           </div>
+
+          <div className="mt-12 max-w-[40rem]">
+            <h2 className="text-sm font-semibold text-muted font-manrope">Right now</h2>
+            <ul className="mt-3 border-t border-line">
+              {now.map((item) => (
+                <li key={item.what} className="py-3 border-b border-line grid gap-0.5 3xl:grid-cols-[17rem_1fr] 3xl:gap-4">
+                  <span className="font-semibold text-text">{item.what}</span>
+                  <span className="text-muted">{item.where}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
-        <div style={{ animationDelay: '0.25s' }} className="fade-up rounded-xl border border-line bg-panel/90 backdrop-blur p-6 3xl:p-8 shadow-[0_20px_60px_-20px_rgba(108,158,248,0.35)]" aria-label="Release checklist">
-          <p className="font-bold text-text">Before every release</p>
-          <ul className="mt-5 space-y-3">
-            {checks.map((item, i) => (
-              <li
-                key={item}
-                className="check-row flex items-start gap-3 text-text"
-                style={{ animationDelay: `${0.8 + i * 0.25}s` }}
-              >
-                <span className="mt-0.5 flex-none w-5 h-5 rounded-full bg-pass/15 text-pass flex items-center justify-center">
-                  <FaCheck size={10} aria-hidden="true" />
-                </span>
-                {item}
-              </li>
-            ))}
-          </ul>
-          <p
-            className="check-row mt-6 pt-4 border-t border-line text-sm font-semibold text-pass"
-            style={{ animationDelay: `${0.8 + checks.length * 0.25}s` }}
-          >
-            {checks.length} of {checks.length} passed
-          </p>
-        </div>
+        <figure className="hidden 5xl:block">
+          <img
+            src={profile}
+            alt="Muhammad Zaryab Khan"
+            width="272"
+            height="272"
+            className="w-full aspect-square object-cover rounded border border-line"
+          />
+          <figcaption className="mt-3 text-sm text-muted">
+            MSc Computer Engineering, Altınbaş University
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

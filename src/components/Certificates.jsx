@@ -23,7 +23,7 @@ const Certificates = () => (
             href={cert.src}
             target="_blank"
             rel="noopener noreferrer"
-            className="block rounded-lg overflow-hidden border border-line bg-white hover:border-accent hover:-translate-y-1 transition"
+            className="block rounded overflow-hidden border border-line bg-white hover:border-accent transition-colors"
           >
             <img src={cert.src} alt={cert.alt} loading="lazy" className="w-full aspect-[4/3] object-contain" />
           </a>

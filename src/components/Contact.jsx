@@ -11,7 +11,7 @@ const details = [
 ];
 
 const inputClass =
-  'w-full px-4 py-3 rounded-lg bg-ink border border-line text-text placeholder-muted/60 focus:outline-none focus:border-accent';
+  'w-full px-4 py-3 rounded bg-ink border border-line text-text placeholder-muted/60 focus:outline-none focus:border-accent';
 
 const Contact = () => {
   const form = useRef();
@@ -61,14 +61,14 @@ const Contact = () => {
           <a
             href="/Muhammad_Zaryab_Khan_CV.pdf"
             download
-            className="mt-8 inline-flex px-5 py-3 rounded-lg border border-line text-text font-bold hover:border-accent transition-colors"
+            className="mt-8 inline-flex px-5 py-3 rounded border border-line text-text font-bold hover:border-accent transition-colors"
           >
             Download CV
           </a>
         </Reveal>
 
         <Reveal delay={120}>
-        <form ref={form} onSubmit={sendEmail} className="rounded-xl border border-line bg-panel p-6 3xl:p-8 space-y-5">
+        <form ref={form} onSubmit={sendEmail} className="rounded-md border border-line bg-panel p-6 3xl:p-8 space-y-5">
           <div>
             <label htmlFor="name" className="block mb-2 font-semibold text-text">Name</label>
             <input id="name" name="user_name" type="text" required autoComplete="name" className={inputClass} />
@@ -84,7 +84,7 @@ const Contact = () => {
           <button
             type="submit"
             disabled={status === 'sending'}
-            className="w-full py-3 rounded-lg bg-accent text-ink font-bold hover:bg-[#86B0FA] transition-colors disabled:opacity-60"
+            className="w-full py-3 rounded bg-accent text-ink font-bold hover:bg-[#17318A] transition-colors disabled:opacity-60"
           >
             {status === 'sending' ? 'Sending…' : 'Send message'}
           </button>

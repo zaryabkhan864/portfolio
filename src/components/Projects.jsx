@@ -43,7 +43,7 @@ const Projects = () => (
       <div className="mt-8 grid gap-6 3xl:grid-cols-2 5xl:grid-cols-3">
         {projects.map((project, i) => (
           <Reveal key={project.title} delay={i * 120} className="h-full">
-          <article className="group h-full flex flex-col rounded-xl border border-line bg-panel overflow-hidden hover:border-accent/60 hover:-translate-y-1 hover:shadow-[0_18px_50px_-24px_rgba(108,158,248,0.5)] transition duration-300">
+          <article className="group h-full flex flex-col rounded-md border border-line bg-panel overflow-hidden hover:border-accent transition-colors duration-200">
             <div className="overflow-hidden border-b border-line">
             <img
               src={project.image}
@@ -51,7 +51,7 @@ const Projects = () => (
               loading="lazy"
               width="900"
               height="600"
-              className="w-full aspect-[3/2] object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+              className="w-full aspect-[3/2] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
             />
             </div>
             <div className="flex flex-col flex-1 p-6">

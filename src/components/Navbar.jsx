@@ -23,7 +23,7 @@ const Navbar = () => {
     <header className="fixed top-0 inset-x-0 z-50 bg-ink/90 backdrop-blur border-b border-line">
       <nav className="max-w-6xl mx-auto flex items-center justify-between px-4 3xl:px-6 h-16" aria-label="Main">
         <NavLink to="/" className="flex items-center gap-3" aria-label="Home">
-          <img src={logo} alt="" width="40" height="40" className="w-10 h-10" />
+          <img src={logo} alt="" width="40" height="40" className="w-10 h-10 invert" />
           <span className="font-bold text-text">Zaryab Khan</span>
         </NavLink>
 

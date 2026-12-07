@@ -7,32 +7,26 @@
   body {
     @apply bg-ink text-text font-manrope antialiased;
   }
+  h1, h2, h3 {
+    @apply font-display;
+  }
   :focus-visible {
-    outline: 2px solid #6C9EF8;
+    outline: 2px solid #1F3FA8;
     outline-offset: 3px;
     border-radius: 4px;
   }
 }
 
-@keyframes check-in {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: none; }
-}
-.check-row {
-  opacity: 0;
-  animation: check-in 0.35s ease-out forwards;
-}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .check-row { animation: none; opacity: 1; }
 }
 
 /* Scroll reveal */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transform: translateY(8px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
 }
 .reveal.is-visible {
   opacity: 1;
@@ -49,17 +43,8 @@
   animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
 
-/* Soft moving glow behind the hero */
-@keyframes glow-drift {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  50% { transform: translate(40px, -20px) scale(1.1); }
-}
-.hero-glow {
-  animation: glow-drift 14s ease-in-out infinite;
-}
 
 @media (prefers-reduced-motion: reduce) {
   .reveal, .reveal.is-visible { opacity: 1; transform: none; transition: none; }
   .fade-up { opacity: 1; animation: none; }
-  .hero-glow { animation: none; }
 }
