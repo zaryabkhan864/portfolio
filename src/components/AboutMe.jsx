@@ -3,7 +3,19 @@ import React from 'react';
 
 const experienceData = [
   {
-    role: "Frontend & Full-Stack Developer",
+    role: "IT Support Engineer and IT Teacher",
+    company: "Gokkusagi International School",
+    location: "Istanbul, Turkey",
+    type: "Full Time",
+    date: "Jan 2023 - Present",
+    expertise: [
+      "Diagnose and resolve technical issues across PCs, smart boards, printers, servers and the school network.",
+      "Support system upgrades and security measures to keep services reliable for all departments.",
+      "Teach IT in English and lead hands-on Arduino and IoT projects."
+    ]
+  },
+  {
+    role: "Frontend & Full-Stack Developer (part-time)",
     company: "Freelance",
     location: "Remote",
     type: "Part Time",
@@ -26,18 +38,6 @@ const experienceData = [
       "Refactored React class components to function components with hooks, using Redux Toolkit for state.",
       "Redesigned client websites with responsive layouts and improved their speed and interactivity.",
       "Built Node.js features such as Stripe payments and SMTP email; documented feature workflows in Confluence."
-    ]
-  },
-  {
-    role: "IT Support Engineer and IT Teacher",
-    company: "Gokkusagi International School",
-    location: "Istanbul, Turkey",
-    type: "Full Time",
-    date: "Jan 2023 - Present",
-    expertise: [
-      "Diagnose and resolve technical issues across PCs, smart boards, printers, servers and the school network.",
-      "Support system upgrades and security measures to keep services reliable for all departments.",
-      "Teach IT in English and lead hands-on Arduino and IoT projects."
     ]
   },
   {
