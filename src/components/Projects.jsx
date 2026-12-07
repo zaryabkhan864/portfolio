@@ -20,6 +20,15 @@ const projects = [
     image: edusync,
     liveLink: 'https://edusync-pro-school.netlify.app',
     codeLink: '',
+    demo: {
+      password: 'Demo@1234',
+      logins: [
+        ['Admin', 'admin@edusync.demo'],
+        ['Teacher', 'teacher@edusync.demo'],
+        ['Student', 'student@edusync.demo'],
+      ],
+      note: 'Also: principal@, coordinator@, finance@ and counselor@edusync.demo',
+    },
   },
   {
     title: 'Mizan',
@@ -108,6 +117,22 @@ const Projects = () => (
               <h3 className="text-lg font-bold text-text">{project.title}</h3>
               <p className="mt-2 text-muted leading-relaxed flex-1">{project.description}</p>
               <p className="mt-4 text-sm text-text/80">{project.techStack}</p>
+              {project.demo && (
+                <div className="mt-4 rounded-md border border-line bg-ink/60 p-3 text-sm">
+                  <p className="font-semibold text-text">Try the demo</p>
+                  <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+                    {project.demo.logins.map(([role, email]) => (
+                      <React.Fragment key={email}>
+                        <dt className="text-muted">{role}</dt>
+                        <dd className="font-mono text-[13px] text-text break-all">{email}</dd>
+                      </React.Fragment>
+                    ))}
+                    <dt className="text-muted">Password</dt>
+                    <dd className="font-mono text-[13px] text-text">{project.demo.password}</dd>
+                  </dl>
+                  <p className="mt-2 text-xs text-muted">{project.demo.note}</p>
+                </div>
+              )}
               {(project.liveLink || project.codeLink) && (
                 <div className="mt-4 pt-4 border-t border-line flex gap-5 text-sm font-semibold">
                   {project.liveLink && (
