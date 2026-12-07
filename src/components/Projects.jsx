@@ -8,7 +8,7 @@ import spyro from '../images/spyro.webp';
 import sniphub from '../images/p2.webp';
 import pandas from '../images/pandas.webp';
 import nftMarket from '../images/p3.webp';
-import handy from '../images/handy.webp';
+import bounties from '../images/bounties.webp';
 
 // Add a real URL to liveLink or codeLink and its button appears on the card.
 const projects = [
@@ -18,7 +18,7 @@ const projects = [
       'School management system, live as a demo for schools in Turkey and Pakistan. Role-based portals for admins, principals, teachers and students, with period-wise attendance, timetables with clash checks, homework, fees with printable receipts, salaries and expenses.',
     techStack: 'React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, Cloudinary',
     image: edusync,
-    liveLink: 'https://gokkusagi-school.onrender.com',
+    liveLink: 'https://edusync-pro-school.netlify.app',
     codeLink: '',
   },
   {
@@ -27,7 +27,7 @@ const projects = [
       'Tracks gold, silver, crypto and US stock trades: profit and loss after fees, price alerts, buy/hold/sell signals with the reasons in plain words, expert forecasts and a market calendar. Multi-user and multi-language.',
     techStack: 'React, Node.js, Express, MongoDB',
     image: mizan,
-    liveLink: 'https://gold-silver-tracker-upx1.onrender.com',
+    liveLink: 'https://mizan-tracker.netlify.app',
     codeLink: '',
   },
   {
@@ -60,11 +60,20 @@ const projects = [
   {
     title: 'The Pandas Society',
     description:
-      'Animated landing page for an NFT collection, with about, utilities, team and whitelist sections.',
-    techStack: 'React, Bootstrap, Framer Motion, AOS',
+      'Landing page for a 10,000-piece NFT collection: animated hero, utilities roadmap with status badges, team and whitelist sections. Images optimised to WebP, about 0.5 MB in total.',
+    techStack: 'React, Framer Motion, CSS',
     image: pandas,
     liveLink: 'https://pandas-nft.vercel.app',
     codeLink: 'https://github.com/zaryabkhan864/Pandas_NFT',
+  },
+  {
+    title: 'DAOHelper Bounties',
+    description:
+      'Kanban board for DAO bounties. Drag cards between stages with a drop placeholder, or move them with buttons on phones and keyboards. Live reward totals, new bounties, and the board is saved in the browser.',
+    techStack: 'React, JavaScript, CSS',
+    image: bounties,
+    liveLink: 'https://daohelper-bounties.netlify.app',
+    codeLink: 'https://github.com/zaryabkhan864/Bounties-',
   },
   {
     title: 'NFT Market',
@@ -72,16 +81,7 @@ const projects = [
       'Landing page for an NFT marketplace with floating artwork, auctions, roadmap and community sections.',
     techStack: 'React, Bootstrap 5',
     image: nftMarket,
-    liveLink: 'https://splendid-meringue-6293b2.netlify.app',
-    codeLink: '',
-  },
-  {
-    title: 'Handy',
-    description:
-      'Landing page for a digital product agency, with services, projects and team sections.',
-    techStack: 'React, Bootstrap 5',
-    image: handy,
-    liveLink: 'https://handy-hacettepe-univeristy.netlify.app',
+    liveLink: 'https://nft-market-landing.netlify.app',
     codeLink: '',
   },
 ];

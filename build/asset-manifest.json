@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/static/css/main.cb4d7e7f.css",
+    "main.js": "/static/js/main.824d531e.js",
+    "static/media/spyro.webp": "/static/media/spyro.fc3a9ce34ac5f935911b.webp",
+    "static/media/p2.webp": "/static/media/p2.14c70ed29d08646c4676.webp",
+    "static/media/p3.webp": "/static/media/p3.0a59d1f8451e46564d8d.webp",
+    "static/media/bounties.webp": "/static/media/bounties.a5100426e3358e2bd574.webp",
+    "static/media/pandas.webp": "/static/media/pandas.c0b8e2195fba8b83f69f.webp",
+    "static/media/buckserve.webp": "/static/media/buckserve.2b51f87741d171d9536a.webp",
+    "static/media/cc2.webp": "/static/media/cc2.311456672561a86d5d17.webp",
+    "static/media/edusync.webp": "/static/media/edusync.95891884a2fe4ef2a5c6.webp",
+    "static/media/mizan.webp": "/static/media/mizan.ba027bbc2fd0e95816bc.webp",
+    "static/media/cc4.webp": "/static/media/cc4.d1ade7b0e00f05f68b6a.webp",
+    "static/media/cc3.webp": "/static/media/cc3.a642d470703635108224.webp",
+    "static/media/profile.webp": "/static/media/profile.23fc8d5a3be4c09025a7.webp",
+    "static/media/cc1.webp": "/static/media/cc1.5a9b4b6844be5a7031a4.webp",
+    "static/media/logo-mzk.webp": "/static/media/logo-mzk.1415aa6703e1c9479771.webp",
+    "index.html": "/index.html",
+    "main.cb4d7e7f.css.map": "/static/css/main.cb4d7e7f.css.map",
+    "main.824d531e.js.map": "/static/js/main.824d531e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb4d7e7f.css",
+    "static/js/main.824d531e.js"
+  ]
+}
