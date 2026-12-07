@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+<div align="center">
+  <h1>Zaryab Khan · Portfolio</h1>
+  <p>My personal site: who I am, where I have worked, and the projects I have built, each with a live link.</p>
+  <p><a href="https://portfolio-zaryabkhan864s-projects.vercel.app"><b>Visit the site</b></a></p>
+  <p>
+    <img alt="React" src="https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=black" />
+    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-38bdf8?logo=tailwindcss" />
+    <img alt="Vercel" src="https://img.shields.io/badge/deployed_on-Vercel-black?logo=vercel" />
+  </p>
+</div>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![Home page](docs/home.jpg)
 
-## Available Scripts
+## What is on the site
 
-In the project directory, you can run:
+- **Home**: a short intro, what I am working on right now and a link to download my CV.
+- **About and experience**: my roles at Gokkusagi International School, freelance web work, Digiteaz and Tabba Heart Institute.
+- **Skills** grouped by front end, back end and tools.
+- **Projects**: eight live apps, from a school management system to a gold and silver tracker, each with a screenshot and links.
+- **Contact** form and links to GitHub and LinkedIn.
 
-### `npm start`
+## Projects shown
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Project | Stack | Live |
+|---|---|---|
+| EduSync Pro, school management system | React, Redux Toolkit, Node.js, MongoDB | [edusync-pro-school.netlify.app](https://edusync-pro-school.netlify.app) |
+| Mizan, gold/silver/crypto/stock tracker | React, Node.js, MongoDB | [mizan-tracker.netlify.app](https://mizan-tracker.netlify.app) |
+| BuckServe, studio website | React, Tailwind CSS | [buckserve.com](https://www.buckserve.com) |
+| SPYRO Gym | React, Tailwind CSS | [spyrogym.vercel.app](https://spyrogym.vercel.app) |
+| SnipHub, NFT dashboard | React, Sass | [snipehub.netlify.app](https://snipehub.netlify.app) |
+| The Pandas Society | React, Framer Motion | [pandas-nft.vercel.app](https://pandas-nft.vercel.app) · [code](https://github.com/zaryabkhan864/Pandas_NFT) |
+| DAOHelper Bounties | React | [daohelper-bounties.netlify.app](https://daohelper-bounties.netlify.app) · [code](https://github.com/zaryabkhan864/Bounties-) |
+| NFT Market | React, Framer Motion | [nft-market-landing.netlify.app](https://nft-market-landing.netlify.app) |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+![Projects section](docs/projects.jpg)
 
-### `npm test`
+## Design notes
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- A light, calm palette (off-white background, Iznik blue accent) with Bricolage Grotesque headings and IBM Plex Sans body text.
+- Short reveal animations on scroll that respect the visitor's “reduce motion” setting.
+- Images are WebP at 2:1, lazy-loaded, with fixed width and height so the page does not jump while loading.
 
-### `npm run build`
+<p align="center"><img src="docs/mobile.jpg" width="300" alt="Mobile view" /></p>
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Run locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/zaryabkhan864/portfolio.git
+cd portfolio
+npm install
+npm start          # http://localhost:3000
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Pushing to `main` deploys to Vercel automatically.
 
-### `npm run eject`
+## Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+src/
+├── components/    # Navbar, Banner, AboutMe, Tech, Projects, Certificates, Contact, Footer, Reveal
+├── images/        # WebP screenshots and profile photo
+└── index.css      # Tailwind layers and animation helpers
+public/
+└── Muhammad_Zaryab_Khan_CV.pdf
+```
