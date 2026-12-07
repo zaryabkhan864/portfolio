@@ -78,8 +78,8 @@ const projects = [
   {
     title: 'NFT Market',
     description:
-      'Landing page for an NFT marketplace with floating artwork, auctions, roadmap and community sections.',
-    techStack: 'React, Bootstrap 5',
+      'Marketplace landing page with a draggable live-auction carousel and ticking countdowns, filterable listings, scroll-driven animations, animated counters and an auto-scrolling top sellers list.',
+    techStack: 'React, Framer Motion, CSS',
     image: nftMarket,
     liveLink: 'https://nft-market-landing.netlify.app',
     codeLink: '',
