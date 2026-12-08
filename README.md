@@ -23,7 +23,7 @@
 
 | Project | Stack | Live |
 |---|---|---|
-| EduSync Pro, school management system | React, Redux Toolkit, Node.js, MongoDB | [edusync-pro-school.netlify.app](https://edusync-pro-school.netlify.app) |
+| EduSync Pro, school management system | React, Redux Toolkit, Node.js, MongoDB | [edusync-demo.onrender.com](https://edusync-demo.onrender.com) |
 | Mizan, gold/silver/crypto/stock tracker | React, Node.js, MongoDB | [mizan-tracker.netlify.app](https://mizan-tracker.netlify.app) |
 | BuckServe, studio website | React, Tailwind CSS | [buckserve.com](https://www.buckserve.com) |
 | SPYRO Gym | React, Tailwind CSS | [spyrogym.vercel.app](https://spyrogym.vercel.app) |

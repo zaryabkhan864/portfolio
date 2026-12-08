@@ -18,7 +18,7 @@ const projects = [
       'School management system, live as a demo for schools in Turkey and Pakistan. Role-based portals for admins, principals, teachers and students, with period-wise attendance, timetables with clash checks, homework, fees with printable receipts, salaries and expenses.',
     techStack: 'React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, Cloudinary',
     image: edusync,
-    liveLink: 'https://edusync-pro-school.netlify.app',
+    liveLink: 'https://edusync-demo.onrender.com/',
     codeLink: '',
     demo: {
       password: 'Demo@1234',
